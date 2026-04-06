@@ -3,7 +3,6 @@
 A astronomical observation API built with **Python + FastAPI** and an interactive dashboard built with **R + Shiny**. Given a location (latitude/longitude) and a date, the system calculates which planets are visible in the sky, their position, sunrise/sunset times, and visible constellations.
 
 <img src="assets/dashboard.png" width="700" alt="AstroDashboard main view"/>
-<img src="assets/api.png" width="700" alt="API response example"/>
 <img src="assets/map.png" width="700" alt="Interactive map"/>
 <img src="assets/graficoaltitud.png" width="700" alt="Graphic altitude"/>
 ---
