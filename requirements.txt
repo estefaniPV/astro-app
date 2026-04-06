@@ -1,0 +1,18 @@
+# ── astro-api — Python requirements ────────────────────────
+# Install with: pip install -r requirements.txt
+
+# API
+fastapi==0.110.0
+uvicorn[standard]==0.29.0
+
+# Astronomical calculations
+skyfield==1.46
+
+# Planetary data (ephemeris file downloaded automatically by skyfield)
+# de421.bsp is downloaded with: load('de421.bsp')
+
+# Validation and typing
+pydantic==2.6.4
+
+# HTTP utilities (for local testing)
+httpx==0.27.0
